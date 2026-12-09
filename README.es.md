@@ -8,7 +8,7 @@ Cuaderno de código visual, bocetos generativos y *patches* experimentales cread
 
 | Preview | Sketch | Descripción | Enlaces |
 | :---: | :--- | :--- | :---: |
-| <img src="./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.gif" width="180" alt="Preview de Color Pixelate Cam" /> | **[Color Pixelate Cam](./sketches/2026-12-05-color-pixelate-cam/README.es.md)**<br><sub>`2026-12-05`</sub> | Captura de cámara pixelada y deformada por un campo Voronoi reactivo al cursor con gradiente cromático continuo. | [Código](./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.js) · [Hydra](https://hydra.ojack.xyz/?sketch_id=9PSA4Z8iYfyxAxC9) |
+| <img src="./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.gif" width="180" alt="Preview de Color Pixelate Cam" /> | **[Color Pixelate Cam](./sketches/2026-12-5-color-pixelate-cam/README.es.md)**<br><sub>`2026-12-05`</sub> | Captura de cámara pixelada y deformada por un campo Voronoi reactivo al cursor con gradiente cromático continuo. | [Código](./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.js) · [Hydra](https://hydra.ojack.xyz/?sketch_id=9PSA4Z8iYfyxAxC9) |
 
 ## Estructura del repositorio
 

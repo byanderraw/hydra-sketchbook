@@ -8,7 +8,7 @@ Visual coding notebook, generative sketches, and experimental patches built with
 
 | Preview | Sketch | Description | Links |
 | :---: | :--- | :--- | :---: |
-| <img src="./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.gif" width="180" alt="Color Pixelate Cam preview" /> | **[Color Pixelate Cam](./sketches/2026-12-05-color-pixelate-cam/README.md)**<br><sub>`2026-12-05`</sub> | Interactive webcam capture pixelated and distorted by a cursor-reactive Voronoi field with a continuous color gradient. | [Code](./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.js) · [Hydra](https://hydra.ojack.xyz/?sketch_id=9PSA4Z8iYfyxAxC9) |
+| <img src="./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.gif" width="180" alt="Color Pixelate Cam preview" /> | **[Color Pixelate Cam](./sketches/2026-12-5-color-pixelate-cam/README.md)**<br><sub>`2026-12-05`</sub> | Interactive webcam capture pixelated and distorted by a cursor-reactive Voronoi field with a continuous color gradient. | [Code](./sketches/2026-12-5-color-pixelate-cam/2026-12-5-color-pixelate-cam.js) · [Hydra](https://hydra.ojack.xyz/?sketch_id=9PSA4Z8iYfyxAxC9) |
 
 ## Repository Structure
 
